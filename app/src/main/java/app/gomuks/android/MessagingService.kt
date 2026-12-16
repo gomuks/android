@@ -165,6 +165,7 @@ class MessagingService : FirebaseMessagingService() {
                 .build(),
         ).setSemanticAction(NotificationCompat.Action.SEMANTIC_ACTION_REPLY)
             .setShowsUserInterface(false)
+            .setAllowGeneratedReplies(false) // TODO this should be configurable
             .build()
 
         val markReadAction = NotificationCompat.Action.Builder(
